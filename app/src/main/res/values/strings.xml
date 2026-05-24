@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Healthcare</string>
+    <string-array name="shift_options">
+        <item>Morning</item>
+        <item>Afternoon</item>
+        <item>Night</item>
+    </string-array>
+    <string-array name="status_options">
+        <item>On Duty</item>
+        <item>On Call</item>
+        <item>On Leave</item>
+    </string-array>
+</resources>
